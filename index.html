@@ -1121,6 +1121,16 @@ footer.tiny{
 }
 
 </style>
+<style>
+.polaroid .caption{
+  font-family:'Times New Roman',Times,serif;
+  font-weight:400;
+  font-size:16px;
+  line-height:1;
+  bottom:14px;
+  color:#2b2b2b;
+}
+</style>
 </head>
 
 <body>
@@ -1333,7 +1343,7 @@ footer.tiny{
 
 
     <footer class="tiny">
-      Make with love by Gianlux
+      Make with love by Kobe Vaughan
     </footer>
 
   </section>
@@ -1836,14 +1846,13 @@ footer.tiny{
 
   var memoriesData = [
 
-    { image:'photo1.jpg', angle:-7 },
-    { image:'photo2.jpg', angle:5 },
-    { image:'photo3.jpg', angle:-3 },
-    { image:'photo4.jpg', angle:8 },
-    { image:'photo5.jpg', angle:-5 },
-    { image:'photo6.jpg', angle:4 },
-    { image:'photo7.jpg', angle:-6 },
-    { image:'photo8.jpg', angle:3 }
+    { image:'photo1.jpg', angle:-7, caption:'maling date' },
+    { image:'photo2.jpg', angle:5, caption:'eh jangan dorong' },
+    { image:'photo3.jpg', angle:-3, caption:'lu berat gj' },
+    { image:'photo4.jpg', angle:8, caption:'soker' },
+    { image:'photo5.jpg', angle:-5, caption:'JOSJISSSS' },
+    { image:'photo6.jpg', angle:4, caption:'jangan nangis, ada aku' },
+    { image:'photo7.jpg', angle:-6, caption:'ilyjelek' }
 
   ];
 
@@ -1912,7 +1921,7 @@ footer.tiny{
 
           '</div>' +
 
-          '<div class="caption">♥</div>';
+          '<div class="caption">' + m.caption + '</div>';
 
 
         card.addEventListener(
